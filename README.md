@@ -6,11 +6,16 @@ a tiny native macOS menu-bar app to watch and kill leftover Node/dev processes.
 ## Install
 
 ```bash
-brew install --cask BartosK97/tap/dead-process-mate
+brew install --cask --no-quarantine bartosk97/tap/dead-process-mate
 ```
 
-That's it — launch **Dead Process Mate** from Spotlight or `/Applications`.
-On first launch, allow notifications when macOS asks.
+- `--no-quarantine` is needed because this build is ad-hoc signed (not notarized
+  yet), so it launches without a Gatekeeper prompt.
+- On **Homebrew 6+** you'll be asked to trust the tap once — run the
+  `brew trust bartosk97/tap` command it prints, then re-run the install.
+
+Then launch **Dead Process Mate** from Spotlight or `/Applications`, and allow
+notifications when macOS asks.
 
 ## Update / uninstall
 
