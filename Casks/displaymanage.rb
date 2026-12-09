@@ -1,6 +1,6 @@
 cask "displaymanage" do
-  version "1.0.0"
-  sha256 "0e9e57bb794e399c83076e00942e27ae5831a9f3047c472e65d1e275fdab9ba9"
+  version "1.0.1"
+  sha256 "c85b9ee56057d966cbe1311543e4c8307dc3f5bfffc1d1604f60f48ebed80174"
 
   url "https://github.com/BartosK97/display-manage-mac/releases/download/v#{version}/DisplayManage-#{version}.dmg"
   name "DisplayManage"
